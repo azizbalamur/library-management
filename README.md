@@ -116,36 +116,6 @@ python -m pytest tests/ -v
 
 ---
 
-## 📝 Commit Geçmişi Önerisi
-
-Projeyi GitHub'a yüklerken şu sırayla commit atabilirsiniz:
-
-```
-git init
-git add database/schema.sql
-git commit -m "feat: veritabanı şeması ve örnek veriler eklendi"
-
-git add database/db.py
-git commit -m "feat: veritabanı bağlantı modülü oluşturuldu"
-
-git add models/
-git commit -m "feat: kitap, üye ve ödünç CRUD modelleri eklendi"
-
-git add cli/
-git commit -m "feat: CLI menüleri ve komut işleyicileri eklendi"
-
-git add main.py
-git commit -m "feat: ana uygulama döngüsü tamamlandı"
-
-git add tests/
-git commit -m "test: tüm CRUD işlemleri için birim testleri eklendi"
-
-git add README.md
-git commit -m "docs: README dosyası oluşturuldu"
-```
-
----
-
 ## 👨‍💻 Geliştirici
 
 Bu proje bir veritabanı yönetim sistemi dersi ödevi olarak geliştirilmiştir.
