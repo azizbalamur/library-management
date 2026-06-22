@@ -97,13 +97,14 @@ def kitap_tablosu(kitaplar):
     if not kitaplar:
         uyari("Gösterilecek kitap yok.")
         return
-    print(f"\n{'ID':<5} {'ISBN':<20} {'Başlık':<30} {'Yazar':<22} {'Yıl':<6} {'Adet':<6} {'Müsait'}")
-    print("─" * 100)
+    print(f"\n{'ID':<5} {'Başlık':<30} {'Yazar':<22} {'Tür':<15} {'Yıl':<6} {'Adet':<6} {'Müsait'}")
+    print("─" * 95)
     for k in kitaplar:
         musait_renk = YESIL if k["musait_adet"] > 0 else KIRMIZI
+        tur = (k["tur"] or "-")
         print(
-            f"{k['id']:<5} {(k['isbn'] or ''):<20} {k['baslik'][:28]:<30} "
-            f"{k['yazar'][:20]:<22} {(str(k['yil']) or '-'):<6} "
+            f"{k['id']:<5} {k['baslik'][:28]:<30} {k['yazar'][:20]:<22} "
+            f"{tur[:13]:<15} {(str(k['yil']) or '-'):<6} "
             f"{k['adet']:<6} {musait_renk}{k['musait_adet']}{SIFIRLA}"
         )
     print()

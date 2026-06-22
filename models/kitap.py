@@ -37,7 +37,7 @@ def tum_kitaplari_listele() -> list:
     """Tüm kitapları döndürür."""
     conn = get_connection()
     try:
-        return conn.execute("SELECT * FROM kitaplar ORDER BY baslik").fetchall()
+        return conn.execute("SELECT * FROM kitaplar ORDER BY id").fetchall()
     finally:
         conn.close()
 
